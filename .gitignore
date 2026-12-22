@@ -1,0 +1,10 @@
+**/__pycache__/
+*.py[cod]
+**/Saved/
+**/Intermediate/
+**/DerivedDataCache/
+**/Binaries/
+**/.vs/
+*.sln
+*.log
+.DS_Store

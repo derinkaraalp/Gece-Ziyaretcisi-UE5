@@ -1,0 +1,15 @@
+{
+  "FileVersion": 3,
+  "Version": 1,
+  "VersionName": "0.1",
+  "FriendlyName": "Gece Ziyaretcisi - Muze Holu",
+  "Description": "Editor-only museum scene and play-in-editor prototype for a fresh Third Person Blueprint project.",
+  "Category": "Editor",
+  "CreatedBy": "Gece Ziyaretcisi",
+  "CanContainContent": true,
+  "EnabledByDefault": true,
+  "Plugins": [
+    {"Name":"PythonScriptPlugin","Enabled":true},
+    {"Name":"EditorScriptingUtilities","Enabled":true}
+  ]
+}
